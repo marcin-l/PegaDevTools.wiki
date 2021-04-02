@@ -1,0 +1,1 @@
+Clipboard enhancements will be described here
