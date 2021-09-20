@@ -2,23 +2,43 @@
 | Feature | Status | Notes |
 |---|---|---|
 | Custom environment header | OK |  |
-| Dev studio header shortcuts | MLP | to be made configurable
-| Close rule form with middle click | OK | can glitch on browser windows refresh
+| Dev studio header shortcuts | MLP | to be made configurable |
+| Close rule form with middle click | OK | can glitch on browser windows refresh | 
 | Hide close button | OK |
 | Allow longer rule names | OK | 
 | Indicate checked-out rules | ALPHA |
-| Copy data page with parameters | OK | available on Parameters tab
-| Refresh data type records | MLP | 
+| Copy data page with parameters | OK | available on Parameters tab |
+| Refresh data type records | MLP | |
 
 # Tracer
 | Feature | Status | Notes |
 |---|---|---|
-| Custom environment header | OK | Needs some CSS tweaking
-| _THREAD, INT, RULE#, ELAPSED_ columns  close button | MLP | DOM elements to be destroyed instead of altering CSS
+| Custom environment header | OK | needs some CSS tweaking
+| _THREAD, INT, RULE#, ELAPSED_ columns close button | MLP | DOM elements to be destroyed instead of altering CSS |
+| Jump to first error/message | OK | |
+| Jump to next / previous error/message | OK | to be enhanced in [Issue 17](https://github.com/marcin-l/PegaDevTools/issues/17)
+| [Open Tracer in tab instead of new windows]((https://github.com/marcin-l/PegaDevTools/issues/15)) | ALPHA | |
+| [Find end or start of a call](https://github.com/marcin-l/PegaDevTools/issues/6) | IDEA | |
+| [Bookmarks](https://github.com/marcin-l/PegaDevTools/issues/4) | IDEA | |
+| [Event count](https://github.com/marcin-l/PegaDevTools/issues/3) | IDEA | low priority |
+| [Floating headers](https://github.com/marcin-l/PegaDevTools/issues/1) | IDEA | low priority |
+
 
 # Clipboard
+| Feature | Status | Notes |
+|---|---|---|
+| Custom environment header | OK |  |
+| Link to pyWorkPage with class name in header| OK |  |
+| Link to RH_1 | OK |  |
+| Filter page properties and values | OK |  |
+| Page class in page header | MLP | same need to be done for Data Pages |
+| Make navigation panel wider | OK | enable in options
+| [Show custom properties values in page header](https://github.com/marcin-l/PegaDevTools/issues/18) | IDEA | |
 
-Extension configuration
+# Extension configuration
+| Feature | Status | Notes |
+|---|---|---|
+| | |  |
 
 # Distribution through extension stores
 | Store| Status | Notes |
