@@ -13,7 +13,8 @@
 # Tracer
 | Feature | Status | Notes |
 |---|---|---|
-| Custom environment header | OK | needs some CSS tweaking
+| Custom environment header | OK | needs some CSS tweaking |
+| Running session indicator | OK | |
 | _THREAD, INT, RULE#, ELAPSED_ columns close button | MLP | DOM elements to be destroyed instead of altering CSS |
 | Jump to first error/message | OK | |
 | Jump to next / previous error/message | OK | to be enhanced in [Issue 17](https://github.com/marcin-l/PegaDevTools/issues/17)
@@ -23,6 +24,10 @@
 | [Event count](https://github.com/marcin-l/PegaDevTools/issues/3) | IDEA | low priority |
 | [Floating headers](https://github.com/marcin-l/PegaDevTools/issues/1) | IDEA | low priority |
 
+# Tracer Options
+| Feature | Status | Notes |
+|---|---|---|
+|  | | |
 
 # Clipboard
 | Feature | Status | Notes |
