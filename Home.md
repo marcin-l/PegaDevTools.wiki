@@ -17,7 +17,10 @@
 | Running session indicator | OK | |
 | _THREAD, INT, RULE#, ELAPSED_ columns close button | MLP | DOM elements to be destroyed instead of altering CSS |
 | Jump to first error/message | OK | |
-| Jump to next / previous error/message | OK | to be enhanced in [Issue 17](https://github.com/marcin-l/PegaDevTools/issues/17)
+| Jump to next/previous error/message | OK | to be enhanced in [Issue 17](https://github.com/marcin-l/PegaDevTools/issues/17) |
+| Event page properties - first-level page navigation | OK |  |
+| [Event page properties - search](https://github.com/marcin-l/PegaDevTools/issues/20) | IDEA | |
+| [Event page properties - highlight](https://github.com/marcin-l/PegaDevTools/issues/21) | IDEA | |
 | [Open Tracer in tab instead of new windows]((https://github.com/marcin-l/PegaDevTools/issues/15)) | ALPHA | |
 | [Find end or start of a call](https://github.com/marcin-l/PegaDevTools/issues/6) | IDEA | |
 | [Bookmarks](https://github.com/marcin-l/PegaDevTools/issues/4) | IDEA | |
@@ -27,7 +30,8 @@
 # Tracer Options
 | Feature | Status | Notes |
 |---|---|---|
-|  | | |
+| Configuration profiles | MLP | |
+| Additive/subtractive configuration sets | IDEA | |
 
 # Clipboard
 | Feature | Status | Notes |
