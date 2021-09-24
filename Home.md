@@ -7,8 +7,9 @@
 | Hide close button | OK |
 | Allow longer rule names | OK | 
 | Indicate checked-out rules | ALPHA |
-| Copy data page with parameters | OK | available on Parameters tab |
+| Copy data page with parameters | OK | available on DP _Parameters _tab |
 | Refresh data type records | MLP | |
+| Make Tracer, Clipboard, LiveUI buttons stand out | OK | |
 
 # Tracer
 | Feature | Status | Notes |
@@ -40,7 +41,7 @@
 | Link to pyWorkPage with class name in header| OK |  |
 | Link to RH_1 | OK |  |
 | Filter page properties and values | OK |  |
-| Page class in page header | MLP | same need to be done for Data Pages |
+| Page class in page header | MLP | same to be done for Data Pages |
 | Make navigation panel wider | OK | enable in options
 | [Show custom properties values in page header](https://github.com/marcin-l/PegaDevTools/issues/18) | IDEA | |
 
