@@ -3,7 +3,7 @@
 |---|---|---|
 | Custom environment header | OK |  |
 | Dev studio header shortcuts | MLP | to be made configurable |
-| Close rule form with middle click | OK | can glitch on browser windows refresh | 
+| Close tabs with middle click | OK | can glitch on browser windows refresh | 
 | Hide close button | OK |
 | Allow longer rule names | OK | 
 | Indicate checked-out rules | ALPHA |
@@ -49,7 +49,17 @@
 # Extension configuration
 | Feature | Status | Notes |
 |---|---|---|
-| | |  |
+|Site configuration | OK | environment URL, label with bg color, env version |
+|Use site label for browser title| OK |
+|Hide OOTB environment header |  OK | |
+| Close tabs with middle click | OK | |
+| Hide close button | OK | |
+| Allow longer rule names | OK | |
+| Indicate checked-out rules | OK | |
+Make clipboard tree navigation wider (50%) | OK | |
+| Disable Clipboard customizations | OK ||
+| Disable Tracer customizations | OK ||
+| Disable Dev Studio customizations | NOK ||
 
 # Distribution through extension stores
 | Store| Status | Notes |
