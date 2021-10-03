@@ -10,6 +10,7 @@
 | Copy data page with parameters | OK | available on DP _Parameters _tab |
 | Refresh data type records | MLP | |
 | Make Tracer, Clipboard, LiveUI buttons stand out | OK | |
+| Button to copy class name to clipboard | OK | |
 
 # Tracer
 | Feature | Status | Notes |
