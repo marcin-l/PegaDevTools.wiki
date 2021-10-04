@@ -2,6 +2,7 @@
 | Feature | Status | Notes |
 |---|---|---|
 | Custom environment header | OK |  |
+| Site label in browser title | OK |  |
 | Dev studio header shortcuts | MLP | to be made configurable |
 | Close tabs with middle click | OK | can glitch on browser windows refresh | 
 | Hide close button | OK |
@@ -38,6 +39,7 @@
 # Clipboard
 | Feature | Status | Notes |
 |---|---|---|
+| Site label in window title | OK |  |
 | Custom environment header | OK |  |
 | Link to pyWorkPage with class name in header| OK |  |
 | Link to RH_1 | OK |  |
