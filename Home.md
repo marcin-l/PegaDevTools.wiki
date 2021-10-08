@@ -1,4 +1,4 @@
-# Dev Studio
+# [Dev Studio](https://github.com/marcin-l/PegaDevTools/wiki/Developer-Studio)
 | Feature | Status | Notes |
 |---|---|---|
 | Custom environment header | OK |  |
@@ -8,19 +8,20 @@
 | Hide close button | OK |
 | Allow longer rule names | OK | 
 | Indicate checked-out rules | ALPHA |
-| Copy data page with parameters | OK | available on DP _Parameters _tab |
+| Copy data page with parameters | OK | available on DP _Parameters_ tab |
 | Refresh data type records | MLP | |
 | Make Tracer, Clipboard, LiveUI buttons stand out | OK | |
-| Button to copy class name to clipboard | OK | |
+| Buttons to copy class name / pzInsKey / ruleset to clipboard | OK | |
 
-# Tracer
+# [Tracer](https://github.com/marcin-l/PegaDevTools/wiki/Tracer)
 | Feature | Status | Notes |
 |---|---|---|
-| Custom environment header | OK | needs some CSS tweaking |
+| Custom environment header | OK | |
 | Running session indicator | OK | |
 | _THREAD, INT, RULE#, ELAPSED_ columns close button | MLP | DOM elements to be destroyed instead of altering CSS |
 | Jump to first error/message | OK | |
 | Jump to next/previous error/message | OK | to be enhanced in [Issue 17](https://github.com/marcin-l/PegaDevTools/issues/17) |
+| Row bookmarks | MLP | |
 | Event page properties - first-level page navigation | OK |  |
 | [Event page properties - search](https://github.com/marcin-l/PegaDevTools/issues/20) | IDEA | |
 | [Event page properties - highlight](https://github.com/marcin-l/PegaDevTools/issues/21) | IDEA | |
@@ -36,7 +37,7 @@
 | Configuration profiles | MLP | |
 | Additive/subtractive configuration sets | IDEA | |
 
-# Clipboard
+# [Clipboard](https://github.com/marcin-l/PegaDevTools/wiki/Clipboard)
 | Feature | Status | Notes |
 |---|---|---|
 | Site label in window title | OK |  |
