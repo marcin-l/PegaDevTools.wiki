@@ -31,16 +31,19 @@ Shows asterisk (*) prefix in tab rule name - feature in Alpha stage
 
 ## Copy data page with parameters
 You need to manually build the string with data page name and parameters to be able to invoke it in many rule types. PDT does that for you.
-[[images/devstudio_datapage_parameters]]
+
+[[images/devstudio_datapage_parameters.jpg]]
 
 ## Refresh data type records
 Refresh records without the need to refresh whole data type, makes it quicker to check for record change.
 
 ## Make Tracer, Clipboard, LiveUI buttons stand out
-Tracer, Clipboard and LiveUI are the most commonly used commonly used tools. 
+Tracer, Clipboard and LiveUI are the most commonly used commonly used tools.
+
 [[images/devstudio_tools_OOTB.jpg]]
 
 PDT makes buttons for these tools stand out more in the footer to meake them a tad quicker to find. Other tools are collapsed to icons.
+
 [[images/devstudio_tools_PDT.jpg]]
 
 ## Copy class name / pzInsKey / ruleset to clipboard
@@ -49,7 +52,7 @@ PDT provides three buttons on a rule form to
 - Copy class name. Sometimes it is awkward to select class name shown in the UI without selecting nearby elements. Additionally copied text does not contain font styling, so you don't have to strip it when pasting to Word document.
 - Copy tab-delimited rule name, class and ruleset. Useful when you have a requirement to prepare implementation documents listing rule changes. 
 
-[[devstudio_rule_copyname.jpg]]
+[[images/devstudio_rule_copyname.jpg]]
  
  ## UI tweaks
  - Home tab name is shortened to free up space
