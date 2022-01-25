@@ -1,5 +1,3 @@
-# Features
-
 ## Site label in window title
 
 ## Custom environment header
@@ -7,11 +5,11 @@
 ## Shortcuts to Work Page and rule page in header
 The most common task in Clipboard is to open primary page of currently opened Work Object. OOTB it requires scrolling the list of pages and hunting for pyWorkPage.
 
-PDT adds a shortcut to pyWorkPage which can save 2-3 seconds each time. 
+PDT adds a shortcut to pyWorkPage which can save 2-3 seconds on each use. 
 
 [[images/clipboard_workpage_shortcut.png]]
 
-Shortcut is also provided for rules 
+Shortcut is also provided for rule page
 
 [[images/clipboard_rulepage_shortcut.png]]
 
@@ -24,7 +22,6 @@ PDT allows to filter properties and values which in many cases might be more con
 [[images/clipboard_page_filter.png]]
 
 ## Page class in page header
-
 
 [[images/clipboard_page_class.png]]
 Only last part of the class is used due to space constraints.
