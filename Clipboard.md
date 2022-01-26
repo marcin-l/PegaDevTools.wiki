@@ -6,24 +6,25 @@
 The most common task in Clipboard is to open primary page of currently opened Work Object. OOTB it requires scrolling the list of pages and hunting for pyWorkPage.
 
 PDT adds a shortcut to pyWorkPage which can save 2-3 seconds on each use. 
-
+<p align="center">
 [[images/clipboard_workpage_shortcut.png]]
-
+ </p>
 Shortcut is also provided for rule page
-
+<p align="center">
 [[images/clipboard_rulepage_shortcut.png]]
-
+ </p>
 ## Work Object status in header
 pyStatusWork status is exposed in the header. 
 
 ## Filter page properties and values
 PDT allows to filter properties and values which in many cases might be more convenient than using browser search. Filter input has focus set on load so you can type searched phrase immediately after page is shown.
-
+<p align="center">
 [[images/clipboard_page_filter.png]]
-
+ </p>
 ## Page class in page header
-
+<p align="center">
 [[images/clipboard_page_class.png]]
+ </p>
 Only last part of the class is used due to space constraints.
 
 ## Make navigation panel wider
