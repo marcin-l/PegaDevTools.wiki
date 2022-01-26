@@ -14,7 +14,7 @@ You can highlight a row by right-clicking on a step number.
 
 ## Tracer options
 
-
+# Feature status
 | Feature | Status | Notes |
 |---|---|---|
 | Custom environment header | OK | |

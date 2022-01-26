@@ -33,6 +33,7 @@ You need to manually build the string with data page name and parameters to be a
 <p align="center">
 [[images/devstudio_datapage_parameters.png]]
  </p>
+
 ## Refresh data type records
 Refresh records without the need to refresh whole data type, makes it quicker to check for record change.
 
@@ -41,7 +42,7 @@ Tracer, Clipboard and LiveUI are the most commonly used tools.
 <p align="center">
 [[images/devstudio_tools_OOTB.jpg]]
  </p>
-PDT makes buttons for these tools stand out more in the footer to meake them a tad quicker to find. Other tools are collapsed to icons.
+PDT makes buttons for these tools stand out more in the footer to make them a tad quicker to find. Other tools are collapsed to icons.
 <p align="center">
 [[images/devstudio_tools_PDT.jpg]]
  </p>
@@ -64,6 +65,7 @@ Close current tab using `Shift+W` shortcut - feature in Alpha stage
  ## UI tweaks
  - Home tab name is shortened to free up space
 
+# Feature status
 | Feature | Status | Notes |
 |---|---|---|
 | Custom environment header | OK |  |
