@@ -5,17 +5,17 @@ Goal of this tool is to improve Pega developer productivity by:
 - Make better use of screen real-estate. This is mainly geared towards consultants working in the field who don't have the luxury of working on multiple screens.
 - Giving more information at a glance
 
-# [Dev Studio](https://github.com/marcin-l/PegaDevTools/wiki/Developer-Studio)
+# [► Dev Studio](https://github.com/marcin-l/PegaDevTools/wiki/Developer-Studio)
 
-# [Tracer](https://github.com/marcin-l/PegaDevTools/wiki/Tracer)
+# [► Tracer](https://github.com/marcin-l/PegaDevTools/wiki/Tracer)
 
-# [Clipboard](https://github.com/marcin-l/PegaDevTools/wiki/Clipboard)
+# [► Clipboard](https://github.com/marcin-l/PegaDevTools/wiki/Clipboard)
 
-# [Extension configuration](https://github.com/marcin-l/PegaDevTools/wiki/Configuration)
+# [► Extension configuration](https://github.com/marcin-l/PegaDevTools/wiki/Configuration)
 
-# Distribution through extension stores
+# Distribution
 | Store| Status | Notes |
 |---|---|---|
-|Chrome Web Store | Planned | |
-|Edge Add-Ons| Planned | |
-|Firefox Add-Ons| Planned |  |
+| Chrome Web Store | Planned | |
+| Edge Add-Ons | Planned | |
+| Firefox Add-Ons | Planned |  |

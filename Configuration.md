@@ -1,8 +1,11 @@
 # Extension configuration
 
+<p align="center">[[images/configuration_extension_options.png]]</p>
+
 If you have browser sync turned on then settings will roam between your synched browsers.
 This does not apply to Tracer configuration profiles. These are local as saved settings are too big to be used with browser storage API.
 
+<p align="center">[[images/configuration_extension_settings.png]]</p>
 
 | Feature | Status | Notes |
 |---|---|---|
