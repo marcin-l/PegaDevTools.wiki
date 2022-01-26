@@ -26,7 +26,7 @@ PDT allows to filter properties and values which in many cases might be more con
 <p align="center">[[images/clipboard_page_filter.png]]</p>
 
 ## Page class in page header
-<p align="center">[[images/clipboard_page_class.png]]</p>
+<p align="center">[[images/clipboard_page_class.jpg]]</p>
 Only last part of the class is used due to space constraints.
 
 ## Make navigation panel wider
