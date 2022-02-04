@@ -53,7 +53,7 @@ PDT provides three buttons on a rule form to
 Toggle sidebar visibility by using `Ctrl+Enter` shortcut - feature in Beta stage
 
 ## Close tab by shortcut
-Close current tab using `Shift+W` shortcut - feature in Alpha stage
+Close current tab using `Ctrl+Q` shortcut - feature in Alpha stage
 
  ## UI tweaks
  - Home tab name is shortened to free up space
