@@ -27,18 +27,15 @@ Only last part of the class is used due to space constraints.
 PDT allows to filter properties and values which in many cases might be more convenient than using browser search. Filter input has focus set on load so you can type searched phrase immediately after page is shown.
 <p align="center">[[images/clipboard_page_filter.png]]</p>
 
+**Known issue**: searching by value does not show property name
+
 ## Wider navigation panel
 Makes it more convenient to navigate the Clipboard structure. Disabled by default, you can turn it on in the extension options.
 Feature proposed and implemented by [Mariusz Woźnica](https://github.com/woznica1970).
 
-# Feature status
-| Feature | Status | Notes |
-|---|---|---|
-| Site label in window title | OK |  |
-| Environment header | OK |  |
-| Shortcuts to Work Page and rule page in header| OK |  |
-| Work Object status in header| OK |  | 
-| Page class in page header | MLP | same to be done for Data Pages |
-| Filter page properties and values | OK |  |
-| Wider navigation panel  | OK | enable in options
-| [Show custom properties values in page header](https://github.com/marcin-l/PegaDevTools/issues/18) | IDEA | |
+Enabled in PDT options
+
+# Upcoming features
+
+## [Show custom properties values in page header](https://github.com/marcin-l/PegaDevTools/issues/18) 
+
